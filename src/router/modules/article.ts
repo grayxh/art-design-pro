@@ -5,7 +5,7 @@ export const articleRoutes: AppRouteRecord = {
   name: 'Article',
   component: '/index/index',
   meta: {
-    title: 'menus.article.title',
+    title: '文章管理',
     icon: 'ri:book-2-line',
     roles: ['R_SUPER', 'R_ADMIN']
   },
@@ -15,7 +15,7 @@ export const articleRoutes: AppRouteRecord = {
       name: 'ArticleList',
       component: '/article/list',
       meta: {
-        title: 'menus.article.articleList',
+        title: '文章列表',
         icon: 'ri:article-line',
         keepAlive: true,
         authList: [
@@ -29,7 +29,7 @@ export const articleRoutes: AppRouteRecord = {
       name: 'ArticleDetail',
       component: '/article/detail',
       meta: {
-        title: 'menus.article.articleDetail',
+        title: '文章详情',
         isHide: true,
         keepAlive: true,
         activePath: '/article/article-list'
@@ -40,7 +40,7 @@ export const articleRoutes: AppRouteRecord = {
       name: 'ArticleComment',
       component: '/article/comment',
       meta: {
-        title: 'menus.article.comment',
+        title: '留言管理',
         icon: 'ri:mail-line',
         keepAlive: true
       }
@@ -50,7 +50,7 @@ export const articleRoutes: AppRouteRecord = {
       name: 'ArticlePublish',
       component: '/article/publish',
       meta: {
-        title: 'menus.article.articlePublish',
+        title: '文章发布',
         icon: 'ri:telegram-2-line',
         keepAlive: true,
         authList: [{ title: '发布', authMark: 'add' }]

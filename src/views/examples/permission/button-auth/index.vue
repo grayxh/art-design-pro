@@ -3,7 +3,7 @@
   <div class="w-full py-2">
     <!-- 页面头部 -->
     <div class="mb-6">
-      <h2 class="m-0 mb-2 text-xl font-medium">{{ $t('menus.examples.permission.buttonAuth') }}</h2>
+      <h2 class="m-0 mb-2 text-xl font-medium">按钮权限演示</h2>
       <p class="m-0 text-sm leading-[1.6] text-g-700">
         此页面演示按钮级别的权限控制，不同用户身份下可见的按钮会有所不同。权限控制基于用户角色和权限码实现。
       </p>

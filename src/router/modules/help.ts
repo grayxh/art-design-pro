@@ -7,7 +7,7 @@ export const helpRoutes: AppRouteRecord[] = [
     path: '',
     component: '',
     meta: {
-      title: 'menus.help.document',
+      title: '官方文档',
       icon: 'ri:bill-line',
       link: WEB_LINKS.DOCS,
       isIframe: false,
@@ -19,7 +19,7 @@ export const helpRoutes: AppRouteRecord[] = [
     path: '',
     component: '',
     meta: {
-      title: 'menus.help.liteVersion',
+      title: '精简版本',
       icon: 'ri:bus-2-line',
       link: WEB_LINKS.LiteVersion,
       isIframe: false,
@@ -31,7 +31,7 @@ export const helpRoutes: AppRouteRecord[] = [
     path: '',
     component: '',
     meta: {
-      title: 'menus.help.oldVersion',
+      title: 'v2.6.1 版本',
       icon: 'ri:subway-line',
       link: WEB_LINKS.OldVersion,
       isIframe: false,
@@ -43,7 +43,7 @@ export const helpRoutes: AppRouteRecord[] = [
     path: '/change/log',
     component: '/change/log',
     meta: {
-      title: 'menus.plan.log',
+      title: '更新日志',
       showTextBadge: `v${__APP_VERSION__}`,
       icon: 'ri:gamepad-line',
       keepAlive: false

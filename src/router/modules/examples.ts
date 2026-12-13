@@ -5,7 +5,7 @@ export const examplesRoutes: AppRouteRecord = {
   name: 'Examples',
   component: '/index/index',
   meta: {
-    title: 'menus.examples.title',
+    title: '功能示例',
     icon: 'ri:sparkling-line'
   },
   children: [
@@ -14,7 +14,7 @@ export const examplesRoutes: AppRouteRecord = {
       name: 'Permission',
       component: '',
       meta: {
-        title: 'menus.examples.permission.title',
+        title: '前端权限',
         icon: 'ri:fingerprint-line'
       },
       children: [
@@ -23,7 +23,7 @@ export const examplesRoutes: AppRouteRecord = {
           name: 'PermissionSwitchRole',
           component: '/examples/permission/switch-role',
           meta: {
-            title: 'menus.examples.permission.switchRole',
+            title: '切换权限',
             icon: 'ri:contacts-line',
             keepAlive: true
           }
@@ -33,7 +33,7 @@ export const examplesRoutes: AppRouteRecord = {
           name: 'PermissionButtonAuth',
           component: '/examples/permission/button-auth',
           meta: {
-            title: 'menus.examples.permission.buttonAuth',
+            title: '按钮权限演示',
             icon: 'ri:mouse-line',
             keepAlive: true,
             authList: [
@@ -53,7 +53,7 @@ export const examplesRoutes: AppRouteRecord = {
           name: 'PermissionPageVisibility',
           component: '/examples/permission/page-visibility',
           meta: {
-            title: 'menus.examples.permission.pageVisibility',
+            title: '超级管理员可见',
             icon: 'ri:user-3-line',
             keepAlive: true,
             roles: ['R_SUPER']
@@ -66,7 +66,7 @@ export const examplesRoutes: AppRouteRecord = {
       name: 'Tabs',
       component: '/examples/tabs',
       meta: {
-        title: 'menus.examples.tabs',
+        title: '标签页',
         icon: 'ri:price-tag-line'
       }
     },
@@ -75,7 +75,7 @@ export const examplesRoutes: AppRouteRecord = {
       name: 'TablesBasic',
       component: '/examples/tables/basic',
       meta: {
-        title: 'menus.examples.tablesBasic',
+        title: '基础表格',
         icon: 'ri:layout-grid-line',
         keepAlive: true
       }
@@ -85,7 +85,7 @@ export const examplesRoutes: AppRouteRecord = {
       name: 'Tables',
       component: '/examples/tables',
       meta: {
-        title: 'menus.examples.tables',
+        title: '高级表格',
         icon: 'ri:table-3',
         keepAlive: true
       }
@@ -95,7 +95,7 @@ export const examplesRoutes: AppRouteRecord = {
       name: 'Forms',
       component: '/examples/forms',
       meta: {
-        title: 'menus.examples.forms',
+        title: '表单',
         icon: 'ri:table-view',
         keepAlive: true
       }
@@ -105,7 +105,7 @@ export const examplesRoutes: AppRouteRecord = {
       name: 'SearchBar',
       component: '/examples/forms/search-bar',
       meta: {
-        title: 'menus.examples.searchBar',
+        title: '搜索表单',
         icon: 'ri:table-line',
         keepAlive: true
       }
@@ -115,7 +115,7 @@ export const examplesRoutes: AppRouteRecord = {
       name: 'TablesTree',
       component: '/examples/tables/tree',
       meta: {
-        title: 'menus.examples.tablesTree',
+        title: '左右布局表格',
         icon: 'ri:layout-2-line',
         keepAlive: true
       }
@@ -125,7 +125,7 @@ export const examplesRoutes: AppRouteRecord = {
       name: 'SocketChat',
       component: '/examples/socket-chat',
       meta: {
-        title: 'menus.examples.socketChat',
+        title: 'Socket 连接',
         icon: 'ri:shake-hands-line',
         keepAlive: true
       }

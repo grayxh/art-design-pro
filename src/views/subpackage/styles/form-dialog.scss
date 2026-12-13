@@ -1,0 +1,67 @@
+:deep(.business-form-dialog .el-dialog__header) {
+  padding-bottom: 8px;
+}
+
+:deep(.business-form-dialog .el-dialog__body) {
+  padding-top: 10px;
+  padding-bottom: 12px;
+}
+
+:deep(.business-form-dialog .el-form-item) {
+  margin-bottom: 10px;
+}
+
+:deep(.business-form-dialog .compact-form-item .el-form-item__label) {
+  white-space: nowrap;
+}
+
+:deep(.business-form-dialog .el-dialog__footer) {
+  padding-top: 10px;
+}
+
+:deep(.business-form-dialog .el-input__wrapper),
+:deep(.business-form-dialog .el-select__wrapper),
+:deep(.business-form-dialog .el-date-editor.el-input) {
+  min-height: 36px;
+}
+
+:deep(.business-form-dialog textarea.el-textarea__inner) {
+  min-height: 64px !important;
+}
+
+:deep(.business-form-dialog-view .el-input.is-disabled .el-input__wrapper),
+:deep(.business-form-dialog-view .el-textarea.is-disabled .el-textarea__inner),
+:deep(.business-form-dialog-view .el-select .el-select__wrapper.is-disabled),
+:deep(.business-form-dialog-view .el-date-editor.is-disabled),
+:deep(.business-form-dialog-view .el-date-editor.is-disabled .el-input__wrapper) {
+  color: var(--art-gray-900);
+  cursor: default;
+  background: var(--el-fill-color-lighter);
+  border-color: var(--el-border-color-lighter);
+  box-shadow: none;
+  opacity: 1;
+}
+
+:deep(.business-form-dialog-view .el-input.is-disabled input),
+:deep(.business-form-dialog-view .el-textarea.is-disabled textarea),
+:deep(
+  .business-form-dialog-view .el-select .el-select__wrapper.is-disabled .el-select__selected-item
+),
+:deep(.business-form-dialog-view .el-date-editor.is-disabled input) {
+  color: var(--art-gray-900);
+  -webkit-text-fill-color: var(--art-gray-900);
+}
+
+:deep(.business-form-dialog-view .el-input.is-disabled .el-input__suffix),
+:deep(.business-form-dialog-view .el-select .el-select__wrapper.is-disabled .el-select__caret),
+:deep(.business-form-dialog-view .el-date-editor.is-disabled .el-input__prefix) {
+  color: var(--art-gray-500);
+}
+
+:deep(.business-form-dialog-view .el-switch.is-disabled) {
+  opacity: 1;
+}
+
+:deep(.business-form-dialog-view .el-switch.is-disabled .el-switch__core) {
+  cursor: default;
+}

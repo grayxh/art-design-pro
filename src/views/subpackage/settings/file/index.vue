@@ -169,7 +169,7 @@
 <script setup lang="ts">
   import type { FunctionalComponent } from 'vue'
   import { h } from 'vue'
-  import { ElSwitch } from 'element-plus'
+  import { ElMessageBox, ElSwitch } from 'element-plus'
   import type { ColumnOption } from '@/types/component'
   import type { SearchFormItem } from '@/components/core/forms/art-search-bar/index.vue'
   import ArtButtonTable from '@/components/core/forms/art-button-table/index.vue'

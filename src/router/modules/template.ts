@@ -5,7 +5,7 @@ export const templateRoutes: AppRouteRecord = {
   name: 'Template',
   component: '/index/index',
   meta: {
-    title: 'menus.template.title',
+    title: '模板中心',
     icon: 'ri:apps-2-line'
   },
   children: [
@@ -14,7 +14,7 @@ export const templateRoutes: AppRouteRecord = {
       name: 'Cards',
       component: '/template/cards',
       meta: {
-        title: 'menus.template.cards',
+        title: '卡片',
         icon: 'ri:wallet-line',
         keepAlive: false
       }
@@ -24,7 +24,7 @@ export const templateRoutes: AppRouteRecord = {
       name: 'Banners',
       component: '/template/banners',
       meta: {
-        title: 'menus.template.banners',
+        title: '横幅',
         icon: 'ri:rectangle-line',
         keepAlive: false
       }
@@ -34,7 +34,7 @@ export const templateRoutes: AppRouteRecord = {
       name: 'Charts',
       component: '/template/charts',
       meta: {
-        title: 'menus.template.charts',
+        title: '图表',
         icon: 'ri:bar-chart-box-line',
         keepAlive: false
       }
@@ -44,7 +44,7 @@ export const templateRoutes: AppRouteRecord = {
       name: 'Map',
       component: '/template/map',
       meta: {
-        title: 'menus.template.map',
+        title: '地图',
         icon: 'ri:map-pin-line',
         keepAlive: true
       }
@@ -54,7 +54,7 @@ export const templateRoutes: AppRouteRecord = {
       name: 'Chat',
       component: '/template/chat',
       meta: {
-        title: 'menus.template.chat',
+        title: '聊天',
         icon: 'ri:message-3-line',
         keepAlive: true
       }
@@ -64,7 +64,7 @@ export const templateRoutes: AppRouteRecord = {
       name: 'Calendar',
       component: '/template/calendar',
       meta: {
-        title: 'menus.template.calendar',
+        title: '日历',
         icon: 'ri:calendar-2-line',
         keepAlive: true
       }
@@ -74,7 +74,7 @@ export const templateRoutes: AppRouteRecord = {
       name: 'Pricing',
       component: '/template/pricing',
       meta: {
-        title: 'menus.template.pricing',
+        title: '定价',
         icon: 'ri:money-cny-box-line',
         keepAlive: true,
         isFullPage: true

@@ -8,7 +8,7 @@
  * - 菜单布局配置（左侧、顶部、混合、双栏）
  * - 主题管理（亮色、暗色、自动）
  * - 菜单主题样式配置
- * - 界面显示开关（面包屑、标签页、语言切换等）
+ * - 界面显示开关（面包屑、标签页等）
  * - 功能开关（手风琴模式、色弱模式、水印等）
  * - 样式配置（边框、圆角、容器宽度、页面过渡）
  * - 节日功能配置
@@ -78,8 +78,6 @@ export const useSettingStore = defineStore(
     const showCrumbs = ref(SETTING_DEFAULT_CONFIG.showCrumbs)
     /** 是否显示工作台标签 */
     const showWorkTab = ref(SETTING_DEFAULT_CONFIG.showWorkTab)
-    /** 是否显示语言切换 */
-    const showLanguage = ref(SETTING_DEFAULT_CONFIG.showLanguage)
     /** 是否显示进度条 */
     const showNprogress = ref(SETTING_DEFAULT_CONFIG.showNprogress)
     /** 是否显示设置引导 */
@@ -269,13 +267,6 @@ export const useSettingStore = defineStore(
     }
 
     /**
-     * 切换语言切换显示
-     */
-    const setLanguage = () => {
-      showLanguage.value = !showLanguage.value
-    }
-
-    /**
      * 切换进度条显示
      */
     const setNprogress = () => {
@@ -390,7 +381,6 @@ export const useSettingStore = defineStore(
       showCrumbs,
       autoClose,
       showWorkTab,
-      showLanguage,
       showNprogress,
       colorWeak,
       showSettingGuide,
@@ -424,7 +414,6 @@ export const useSettingStore = defineStore(
       setShowRefreshButton,
       setCrumbs,
       setWorkTab,
-      setLanguage,
       setNprogress,
       setColorWeak,
       hideSettingGuide,

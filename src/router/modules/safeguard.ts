@@ -5,7 +5,7 @@ export const safeguardRoutes: AppRouteRecord = {
   name: 'Safeguard',
   component: '/index/index',
   meta: {
-    title: 'menus.safeguard.title',
+    title: '运维管理',
     icon: 'ri:shield-check-line',
     keepAlive: false
   },
@@ -15,7 +15,7 @@ export const safeguardRoutes: AppRouteRecord = {
       name: 'SafeguardServer',
       component: '/safeguard/server',
       meta: {
-        title: 'menus.safeguard.server',
+        title: '服务器管理',
         icon: 'ri:hard-drive-3-line',
         keepAlive: true
       }

@@ -3,9 +3,7 @@
   <div class="w-full py-2">
     <!-- 页面头部 -->
     <div class="mb-6">
-      <h2 class="m-0 mb-2 text-xl font-medium">{{
-        $t('menus.examples.permission.pageVisibility')
-      }}</h2>
+      <h2 class="m-0 mb-2 text-xl font-medium">超级管理员可见</h2>
       <p class="m-0 text-sm leading-[1.6] text-g-700">
         此页面仅对<strong class="font-semibold text-warning">超级管理员</strong
         >用户可见，演示页面级别的权限控制。 如果您能看到此页面，说明您拥有相应的访问权限。
@@ -63,7 +61,7 @@
   name: 'PermissionPageVisibility',
   component: '/examples/permission/page-visibility',
   meta: {
-    title: 'menus.permission.pageVisibility',
+    title: '超级管理员可见',
     roles: ['R_SUPER'], // 仅超级管理员可访问
     keepAlive: true
   }
@@ -113,7 +111,7 @@
       "name": "Permission",
       "component": "Layout",
       "meta": {
-        "title": "menus.permission.title",
+        "title": "前端权限",
         "icon": ""
       },
       "children": [
@@ -123,7 +121,7 @@
           "name": "PermissionPageVisibility",
           "component": "permission/page-visibility/index",
           "meta": {
-            "title": "menus.permission.pageVisibility",
+            "title": "超级管理员可见",
             "keepAlive": true
           }
         }

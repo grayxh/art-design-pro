@@ -8,21 +8,20 @@
 
       <div class="auth-right-wrap">
         <div class="form">
-          <h3 class="title">{{ $t('register.title') }}</h3>
-          <p class="sub-title">{{ $t('register.subTitle') }}</p>
+          <h3 class="title">创建账号</h3>
+          <p class="sub-title">欢迎加入我们，请填写以下信息完成注册</p>
           <ElForm
             class="mt-7.5"
             ref="formRef"
             :model="formData"
             :rules="rules"
             label-position="top"
-            :key="formKey"
           >
             <ElFormItem prop="username">
               <ElInput
                 class="custom-height"
                 v-model.trim="formData.username"
-                :placeholder="$t('register.placeholder.username')"
+                placeholder="请输入账号"
               />
             </ElFormItem>
 
@@ -30,7 +29,7 @@
               <ElInput
                 class="custom-height"
                 v-model.trim="formData.password"
-                :placeholder="$t('register.placeholder.password')"
+                placeholder="请输入密码"
                 type="password"
                 autocomplete="off"
                 show-password
@@ -41,7 +40,7 @@
               <ElInput
                 class="custom-height"
                 v-model.trim="formData.confirmPassword"
-                :placeholder="$t('register.placeholder.confirmPassword')"
+                placeholder="请再次输入密码"
                 type="password"
                 autocomplete="off"
                 @keyup.enter="register"
@@ -51,11 +50,11 @@
 
             <ElFormItem prop="agreement">
               <ElCheckbox v-model="formData.agreement">
-                {{ $t('register.agreeText') }}
+                我同意
                 <RouterLink
                   style="color: var(--theme-color); text-decoration: none"
                   to="/privacy-policy"
-                  >{{ $t('register.privacyPolicy') }}</RouterLink
+                  >《隐私政策》</RouterLink
                 >
               </ElCheckbox>
             </ElFormItem>
@@ -68,15 +67,13 @@
                 :loading="loading"
                 v-ripple
               >
-                {{ $t('register.submitBtnText') }}
+                注册
               </ElButton>
             </div>
 
             <div class="mt-5 text-sm text-g-600">
-              <span>{{ $t('register.hasAccount') }}</span>
-              <RouterLink class="text-theme" :to="{ name: 'Login' }">{{
-                $t('register.toLogin')
-              }}</RouterLink>
+              <span>已有账号？</span>
+              <RouterLink class="text-theme" :to="{ name: 'Login' }">去登录</RouterLink>
             </div>
           </ElForm>
         </div>
@@ -86,7 +83,6 @@
 </template>
 
 <script setup lang="ts">
-  import { useI18n } from 'vue-i18n'
   import type { FormInstance, FormRules } from 'element-plus'
 
   defineOptions({ name: 'Register' })
@@ -103,17 +99,10 @@
   const PASSWORD_MIN_LENGTH = 6
   const REDIRECT_DELAY = 1000
 
-  const { t, locale } = useI18n()
   const router = useRouter()
   const formRef = ref<FormInstance>()
 
   const loading = ref(false)
-  const formKey = ref(0)
-
-  // 监听语言切换，重置表单
-  watch(locale, () => {
-    formKey.value++
-  })
 
   const formData = reactive<RegisterForm>({
     username: '',
@@ -128,7 +117,7 @@
    */
   const validatePassword = (_rule: any, value: string, callback: (error?: Error) => void) => {
     if (!value) {
-      callback(new Error(t('register.placeholder.password')))
+      callback(new Error('请输入密码'))
       return
     }
 
@@ -149,12 +138,12 @@
     callback: (error?: Error) => void
   ) => {
     if (!value) {
-      callback(new Error(t('register.rule.confirmPasswordRequired')))
+      callback(new Error('请再次输入密码'))
       return
     }
 
     if (value !== formData.password) {
-      callback(new Error(t('register.rule.passwordMismatch')))
+      callback(new Error('两次输入密码不一致!'))
       return
     }
 
@@ -167,7 +156,7 @@
    */
   const validateAgreement = (_rule: any, value: boolean, callback: (error?: Error) => void) => {
     if (!value) {
-      callback(new Error(t('register.rule.agreementRequired')))
+      callback(new Error('请同意隐私协议'))
       return
     }
     callback()
@@ -175,17 +164,17 @@
 
   const rules = computed<FormRules<RegisterForm>>(() => ({
     username: [
-      { required: true, message: t('register.placeholder.username'), trigger: 'blur' },
+      { required: true, message: '请输入账号', trigger: 'blur' },
       {
         min: USERNAME_MIN_LENGTH,
         max: USERNAME_MAX_LENGTH,
-        message: t('register.rule.usernameLength'),
+        message: '长度在 3 到 20 个字符',
         trigger: 'blur'
       }
     ],
     password: [
       { required: true, validator: validatePassword, trigger: 'blur' },
-      { min: PASSWORD_MIN_LENGTH, message: t('register.rule.passwordLength'), trigger: 'blur' }
+      { min: PASSWORD_MIN_LENGTH, message: '密码长度不能小于6位', trigger: 'blur' }
     ],
     confirmPassword: [{ required: true, validator: validateConfirmPassword, trigger: 'blur' }],
     agreement: [{ validator: validateAgreement, trigger: 'change' }]

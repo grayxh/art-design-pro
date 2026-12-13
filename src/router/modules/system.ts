@@ -5,7 +5,7 @@ export const systemRoutes: AppRouteRecord = {
   name: 'System',
   component: '/index/index',
   meta: {
-    title: 'menus.system.title',
+    title: '系统管理',
     icon: 'ri:user-3-line',
     roles: ['R_SUPER', 'R_ADMIN']
   },
@@ -15,7 +15,7 @@ export const systemRoutes: AppRouteRecord = {
       name: 'User',
       component: '/system/user',
       meta: {
-        title: 'menus.system.user',
+        title: '用户管理',
         icon: 'ri:user-line',
         keepAlive: true,
         roles: ['R_SUPER', 'R_ADMIN']
@@ -26,7 +26,7 @@ export const systemRoutes: AppRouteRecord = {
       name: 'Role',
       component: '/system/role',
       meta: {
-        title: 'menus.system.role',
+        title: '角色管理',
         icon: 'ri:user-settings-line',
         keepAlive: true,
         roles: ['R_SUPER']
@@ -37,7 +37,7 @@ export const systemRoutes: AppRouteRecord = {
       name: 'UserCenter',
       component: '/system/user-center',
       meta: {
-        title: 'menus.system.userCenter',
+        title: '个人中心',
         icon: 'ri:user-line',
         isHide: true,
         keepAlive: true,
@@ -49,7 +49,7 @@ export const systemRoutes: AppRouteRecord = {
       name: 'Menus',
       component: '/system/menu',
       meta: {
-        title: 'menus.system.menu',
+        title: '菜单管理',
         icon: 'ri:menu-line',
         keepAlive: true,
         roles: ['R_SUPER'],
@@ -65,7 +65,7 @@ export const systemRoutes: AppRouteRecord = {
       name: 'Nested',
       component: '',
       meta: {
-        title: 'menus.system.nested',
+        title: '嵌套菜单',
         icon: 'ri:menu-unfold-3-line',
         keepAlive: true
       },
@@ -75,7 +75,7 @@ export const systemRoutes: AppRouteRecord = {
           name: 'NestedMenu1',
           component: '/system/nested/menu1',
           meta: {
-            title: 'menus.system.menu1',
+            title: '菜单1',
             icon: 'ri:align-justify',
             keepAlive: true
           }
@@ -85,7 +85,7 @@ export const systemRoutes: AppRouteRecord = {
           name: 'NestedMenu2',
           component: '',
           meta: {
-            title: 'menus.system.menu2',
+            title: '菜单2',
             icon: 'ri:align-justify',
             keepAlive: true
           },
@@ -95,7 +95,7 @@ export const systemRoutes: AppRouteRecord = {
               name: 'NestedMenu2-1',
               component: '/system/nested/menu2',
               meta: {
-                title: 'menus.system.menu21',
+                title: '菜单2-1',
                 icon: 'ri:align-justify',
                 keepAlive: true
               }
@@ -107,7 +107,7 @@ export const systemRoutes: AppRouteRecord = {
           name: 'NestedMenu3',
           component: '',
           meta: {
-            title: 'menus.system.menu3',
+            title: '菜单3',
             icon: 'ri:align-justify',
             keepAlive: true
           },
@@ -117,7 +117,7 @@ export const systemRoutes: AppRouteRecord = {
               name: 'NestedMenu3-1',
               component: '/system/nested/menu3',
               meta: {
-                title: 'menus.system.menu31',
+                title: '菜单3-1',
                 keepAlive: true
               }
             },
@@ -126,7 +126,7 @@ export const systemRoutes: AppRouteRecord = {
               name: 'NestedMenu3-2',
               component: '',
               meta: {
-                title: 'menus.system.menu32',
+                title: '菜单3-2',
                 keepAlive: true
               },
               children: [
@@ -135,7 +135,7 @@ export const systemRoutes: AppRouteRecord = {
                   name: 'NestedMenu3-2-1',
                   component: '/system/nested/menu3/menu3-2',
                   meta: {
-                    title: 'menus.system.menu321',
+                    title: '菜单3-2-1',
                     keepAlive: true
                   }
                 }

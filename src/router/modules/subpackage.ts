@@ -5,7 +5,7 @@ export const subpackageRoutes: AppRouteRecord = {
   name: 'Subpackage',
   component: '/index/index',
   meta: {
-    title: 'menus.subpackage.title',
+    title: '分包管理',
     icon: 'ri:box-3-line',
     keepAlive: false
   },
@@ -15,7 +15,7 @@ export const subpackageRoutes: AppRouteRecord = {
       name: 'SubpackageList',
       component: '/subpackage/index',
       meta: {
-        title: 'menus.subpackage.list',
+        title: '分包列表',
         icon: 'ri:list-check-3',
         keepAlive: true
       }
@@ -25,7 +25,7 @@ export const subpackageRoutes: AppRouteRecord = {
       name: 'SubpackageCompany',
       component: '/subpackage/company',
       meta: {
-        title: 'menus.subpackage.company',
+        title: '企业管理',
         icon: 'ri:building-2-line',
         keepAlive: true
       }
@@ -35,7 +35,7 @@ export const subpackageRoutes: AppRouteRecord = {
       name: 'SubpackagePersonnel',
       component: '/subpackage/personnel',
       meta: {
-        title: 'menus.subpackage.personnel',
+        title: '人员管理',
         icon: 'ri:group-line',
         keepAlive: true
       }
@@ -45,7 +45,7 @@ export const subpackageRoutes: AppRouteRecord = {
       name: 'SubpackageSettings',
       component: '',
       meta: {
-        title: 'menus.subpackage.settings',
+        title: '系统设置',
         icon: 'ri:settings-3-line',
         keepAlive: true
       },
@@ -55,7 +55,7 @@ export const subpackageRoutes: AppRouteRecord = {
           name: 'SubpackageDict',
           component: '/subpackage/settings/dict',
           meta: {
-            title: 'menus.subpackage.dict',
+            title: '字典管理',
             icon: 'ri:book-2-line',
             keepAlive: true
           }
@@ -65,7 +65,7 @@ export const subpackageRoutes: AppRouteRecord = {
           name: 'SubpackageFile',
           component: '/subpackage/settings/file',
           meta: {
-            title: 'menus.subpackage.file',
+            title: '文件管理',
             icon: 'ri:file-list-3-line',
             keepAlive: true
           }
@@ -75,7 +75,7 @@ export const subpackageRoutes: AppRouteRecord = {
           name: 'SubpackageCodeGenerator',
           component: '/subpackage/settings/generator',
           meta: {
-            title: 'menus.subpackage.generator',
+            title: '代码生成',
             icon: 'ri:code-box-line',
             keepAlive: true
           }

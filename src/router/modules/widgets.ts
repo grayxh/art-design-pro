@@ -5,7 +5,7 @@ export const widgetsRoutes: AppRouteRecord = {
   name: 'Widgets',
   component: '/index/index',
   meta: {
-    title: 'menus.widgets.title',
+    title: '组件中心',
     icon: 'ri:apps-2-add-line'
   },
   children: [
@@ -14,7 +14,7 @@ export const widgetsRoutes: AppRouteRecord = {
       name: 'Icon',
       component: '/widgets/icon',
       meta: {
-        title: 'menus.widgets.icon',
+        title: '图标',
         icon: 'ri:palette-line',
         keepAlive: true
       }
@@ -24,7 +24,7 @@ export const widgetsRoutes: AppRouteRecord = {
       name: 'ImageCrop',
       component: '/widgets/image-crop',
       meta: {
-        title: 'menus.widgets.imageCrop',
+        title: '图像裁剪',
         icon: 'ri:screenshot-line',
         keepAlive: true
       }
@@ -34,7 +34,7 @@ export const widgetsRoutes: AppRouteRecord = {
       name: 'Excel',
       component: '/widgets/excel',
       meta: {
-        title: 'menus.widgets.excel',
+        title: 'Excel 导入导出',
         icon: 'ri:download-2-line',
         keepAlive: true
       }
@@ -44,7 +44,7 @@ export const widgetsRoutes: AppRouteRecord = {
       name: 'Video',
       component: '/widgets/video',
       meta: {
-        title: 'menus.widgets.video',
+        title: '视频播放器',
         icon: 'ri:vidicon-line',
         keepAlive: true
       }
@@ -54,7 +54,7 @@ export const widgetsRoutes: AppRouteRecord = {
       name: 'CountTo',
       component: '/widgets/count-to',
       meta: {
-        title: 'menus.widgets.countTo',
+        title: '数字滚动',
         icon: 'ri:anthropic-line',
         keepAlive: false
       }
@@ -64,7 +64,7 @@ export const widgetsRoutes: AppRouteRecord = {
       name: 'WangEditor',
       component: '/widgets/wang-editor',
       meta: {
-        title: 'menus.widgets.wangEditor',
+        title: '富文本编辑器',
         icon: 'ri:t-box-line',
         keepAlive: true
       }
@@ -74,7 +74,7 @@ export const widgetsRoutes: AppRouteRecord = {
       name: 'Watermark',
       component: '/widgets/watermark',
       meta: {
-        title: 'menus.widgets.watermark',
+        title: '水印',
         icon: 'ri:water-flash-line',
         keepAlive: true
       }
@@ -84,7 +84,7 @@ export const widgetsRoutes: AppRouteRecord = {
       name: 'ContextMenu',
       component: '/widgets/context-menu',
       meta: {
-        title: 'menus.widgets.contextMenu',
+        title: '右键菜单',
         icon: 'ri:menu-2-line',
         keepAlive: true
       }
@@ -94,7 +94,7 @@ export const widgetsRoutes: AppRouteRecord = {
       name: 'Qrcode',
       component: '/widgets/qrcode',
       meta: {
-        title: 'menus.widgets.qrcode',
+        title: '二维码',
         icon: 'ri:qr-code-line',
         keepAlive: true
       }
@@ -104,7 +104,7 @@ export const widgetsRoutes: AppRouteRecord = {
       name: 'Drag',
       component: '/widgets/drag',
       meta: {
-        title: 'menus.widgets.drag',
+        title: '拖拽',
         icon: 'ri:drag-move-fill',
         keepAlive: true
       }
@@ -114,7 +114,7 @@ export const widgetsRoutes: AppRouteRecord = {
       name: 'TextScroll',
       component: '/widgets/text-scroll',
       meta: {
-        title: 'menus.widgets.textScroll',
+        title: '文字滚动',
         icon: 'ri:input-method-line',
         keepAlive: true
       }
@@ -124,10 +124,10 @@ export const widgetsRoutes: AppRouteRecord = {
       name: 'Fireworks',
       component: '/widgets/fireworks',
       meta: {
-        title: 'menus.widgets.fireworks',
+        title: '礼花',
         icon: 'ri:magic-line',
         keepAlive: true,
-        showTextBadge: 'Hot'
+        showTextBadge: '热门'
       }
     },
     {
@@ -135,7 +135,7 @@ export const widgetsRoutes: AppRouteRecord = {
       name: 'ElementUI',
       component: '',
       meta: {
-        title: 'menus.widgets.elementUI',
+        title: '组件总览',
         icon: 'ri:apps-2-line',
         keepAlive: false,
         link: 'https://element-plus.org/zh-CN/component/overview.html',

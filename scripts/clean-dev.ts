@@ -426,73 +426,6 @@ export const upgradeLogList = ref<UpgradeLog[]>([])
   }
 }
 
-// 清理语言文件
-async function cleanLanguageFiles() {
-  const languageFiles = [
-    { path: 'src/locales/langs/zh.json', name: '中文语言文件' },
-    { path: 'src/locales/langs/en.json', name: '英文语言文件' }
-  ]
-
-  for (const { path: langPath, name } of languageFiles) {
-    try {
-      const fullPath = path.resolve(process.cwd(), langPath)
-      const content = await fs.readFile(fullPath, 'utf-8')
-      const langData = JSON.parse(content)
-
-      const menusToRemove = [
-        'widgets',
-        'template',
-        'article',
-        'examples',
-        'safeguard',
-        'plan',
-        'help'
-      ]
-
-      if (langData.menus) {
-        menusToRemove.forEach((menuKey) => {
-          if (langData.menus[menuKey]) {
-            delete langData.menus[menuKey]
-          }
-        })
-
-        if (langData.menus.dashboard) {
-          if (langData.menus.dashboard.analysis) {
-            delete langData.menus.dashboard.analysis
-          }
-          if (langData.menus.dashboard.ecommerce) {
-            delete langData.menus.dashboard.ecommerce
-          }
-        }
-
-        if (langData.menus.system) {
-          const systemKeysToRemove = [
-            'nested',
-            'menu1',
-            'menu2',
-            'menu21',
-            'menu3',
-            'menu31',
-            'menu32',
-            'menu321'
-          ]
-          systemKeysToRemove.forEach((key) => {
-            if (langData.menus.system[key]) {
-              delete langData.menus.system[key]
-            }
-          })
-        }
-      }
-
-      await fs.writeFile(fullPath, JSON.stringify(langData, null, 2), 'utf-8')
-      console.log(`     ${icons.success} ${fmt.success(`清理${name}完成`)}`)
-    } catch (err) {
-      console.log(`     ${icons.error} ${fmt.error(`清理${name}失败`)}`)
-      console.log(`     ${fmt.dim('错误详情: ' + err)}`)
-    }
-  }
-}
-
 // 清理快速入口组件
 async function cleanFastEnterComponent() {
   const fastEnterPath = path.resolve(process.cwd(), 'src/config/fastEnter.ts')
@@ -808,17 +741,12 @@ async function main() {
   await cleanChangeLog()
   console.log()
 
-  console.log(`  ${fmt.badge('步骤 5/6', theme.bgBlue)} ${fmt.title('清理语言文件')}`)
-  console.log()
-  await cleanLanguageFiles()
-  console.log()
-
-  console.log(`  ${fmt.badge('步骤 6/7', theme.bgBlue)} ${fmt.title('清理快速入口')}`)
+  console.log(`  ${fmt.badge('步骤 5/6', theme.bgBlue)} ${fmt.title('清理快速入口')}`)
   console.log()
   await cleanFastEnterComponent()
   console.log()
 
-  console.log(`  ${fmt.badge('步骤 7/7', theme.bgBlue)} ${fmt.title('更新菜单接口')}`)
+  console.log(`  ${fmt.badge('步骤 6/6', theme.bgBlue)} ${fmt.title('更新菜单接口')}`)
   console.log()
   await updateMenuApi()
 
